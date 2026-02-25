@@ -1,7 +1,10 @@
 <h1 align="center">👋 Hey, I'm Harshad Phadtare</h1>
 <h3 align="center">Data Analyst | Python • SQL • Power BI • Tableau</h3>
- Mumbai, India
-</p>
+ <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&center=true&vCenter=true&width=820&color=4CAF50&lines=Turning+Raw+Data+Into+Actionable+Insights;From+Data+to+Decisions;Turning+Numbers+Into+Business+Stories;Exploring+Data+to+Reveal+Hidden+Patterns;Learning+Analytics+Building+Insights;Growing+With+Data+Every+Day"/>
+
+</div>
 
 ## 🙋‍♂️ About Me
 
@@ -36,13 +39,30 @@ I'm a Data Analyst with 1+ year of hands-on experience turning raw data into act
 
 ## 🚀 Featured Projects
 
-### 🔄 [Sales Analysis Dashboard](#)
-> Python • Scikit-learn • Power BI
+### 🔄 [👕 Clothing Sales Analysis Dashboard](#)
+> Python • SQL • Power BI • Pandas • NumPy • Advanced Excel
 
-Built churn prediction models (Logistic Regression, Random Forest) on customer data. Performed EDA and statistical analysis, then visualized insights in Power BI to support customer retention strategies.
-- ✅ **85% model accuracy**
-- 📊 Interactive dashboard highlighting at-risk customer segments
+Developed an end-to-end clothing sales analytics solution by cleaning, transforming, and analyzing multi-source retail data. Performed exploratory data analysis (EDA) to uncover sales trends, seasonal demand patterns, and product performance. Delivered interactive Power BI dashboards to support inventory planning, pricing strategy, and revenue optimization.
+
+Key Highlights
+
+📈 Identified top-performing product categories, regions, and customer segments
+
+📊 Built interactive dashboards with filters for brand, category, season, and location
+
+🧮 Processed and analyzed large datasets using Python (Pandas, NumPy) and SQL
+
+📑 Utilized Advanced Excel for validation, pivot analysis, and reconciliation
+
 ---
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/harshad phadtare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harshad phadtare" height="30" width="40" /></a>
+<a href="https://instagram.com/harshad451" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="harshad451" height="30" width="40" /></a>
+<a href="mailto:phadtareharshad949@gmail.com">
+  <img align="center" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="email" height="30" width="40" />
+</a>
+</p>
 <p align="center">
   <i>"Without data, you're just another person with an opinion." – W. Edwards Deming</i>
 </p>
